@@ -14,7 +14,7 @@
 
 <p data-importer="text" align="left">
   <code>&gt;</code> <b>Focus:</b> Aspiring cybersecurity specialist, full-stack developer, and indie game creator<br>
-  <code>&gt;</code> <b>Building:</b> <i>Phlegmatic</i> (C++ and Raylib) alongside web and ML projects<br>
+  <code>&gt;</code> <b>Building:</b> <i>EiSync</i> and <i>Phlegmatic</i> (C++ and Raylib) alongside web and ML projects<br>
   <code>&gt;</code> <b>Status:</b> Open to hackathons, internships, and collaborative builds
 </p>
 
@@ -94,8 +94,8 @@
 </div>
 
 <div align="center">
-  <a href="https://github.com/eitophetamine9/Phlegmatic">
-    <img src="https://github-readme-stats-ten-mu-57.vercel.app/api/pin/?username=eitophetamine9&repo=Phlegmatic&theme=vue-dark&cache_seconds=1800&v=2" alt="Phlegmatic Repository Card" />
+  <a href="https://github.com/eitophetamine9/EiSync">
+    <img src="https://github-readme-stats-ten-mu-57.vercel.app/api/pin/?username=eitophetamine9&repo=EiSync&theme=vue-dark&cache_seconds=1800&v=2" alt="EiSync Repository Card" />
   </a>
 </div>
 
@@ -107,13 +107,17 @@
 
 <div align="center">
   <a href="https://github.com/eitophetamine9/EiCube">
-    <img src="https://github-readme-stats-ten-mu-57.vercel.app/api/pin/?username=eitophetamine9&repo=EiCube&theme=vue-dark&cache_seconds=1800&v=2" alt="EiCube Repository Card" />
+    <img src="https://github-readme-stats-ten-mu-57.vercel.app/api/pin/?username=eitophetamine9&repo=EiCube&theme=vue-dark&cache_seconds=1800&v=2" height="160" alt="EiCube Repository Card" />
   </a>&nbsp;&nbsp;
+  <a href="https://github.com/eitophetamine9/EiSync">
+    <img src="https://github-readme-stats-ten-mu-57.vercel.app/api/pin/?username=eitophetamine9&repo=EiSync&theme=vue-dark&cache_seconds=1800&v=2" height="160" alt="EiSync Repository Card" />
+  </a>
+  <br><br>
   <a href="https://github.com/eitophetamine9/ISourceKo">
-    <img src="https://github-readme-stats-ten-mu-57.vercel.app/api/pin/?username=eitophetamine9&repo=ISourceKo&theme=vue-dark&cache_seconds=1800&v=2" alt="ISourceKo Repository Card" />
+    <img src="https://github-readme-stats-ten-mu-57.vercel.app/api/pin/?username=eitophetamine9&repo=ISourceKo&theme=vue-dark&cache_seconds=1800&v=2" height="160" alt="ISourceKo Repository Card" />
   </a>&nbsp;&nbsp;
   <a href="https://github.com/eitophetamine9/Phlegmatic">
-    <img src="https://github-readme-stats-ten-mu-57.vercel.app/api/pin/?username=eitophetamine9&repo=Phlegmatic&theme=vue-dark&cache_seconds=1800&v=2" alt="Phlegmatic Repository Card" />
+    <img src="https://github-readme-stats-ten-mu-57.vercel.app/api/pin/?username=eitophetamine9&repo=Phlegmatic&theme=vue-dark&cache_seconds=1800&v=2" height="160" alt="Phlegmatic Repository Card" />
   </a>
 </div>
 
