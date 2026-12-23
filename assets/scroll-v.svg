@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 46" width="680" height="46" role="img" aria-label="Jam With Me">
+  <rect x="1" y="1" width="678" height="44" rx="4" fill="#14100D" stroke="#B88B4A" stroke-width="1.2" />
+  <rect x="5" y="5" width="670" height="36" rx="2" fill="none" stroke="#B88B4A" stroke-width="0.5" opacity="0.45" />
+  <polygon points="24,23 29,18 34,23 29,28" fill="#D4A862" />
+  <polygon points="646,23 651,18 656,23 651,28" fill="#D4A862" />
+  <text x="340" y="28" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="15.5" font-weight="700" letter-spacing="3.5" fill="#E6D5BC">
+    JAM WITH ME
+  </text>
+</svg>
