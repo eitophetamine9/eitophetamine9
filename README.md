@@ -6,7 +6,7 @@
 
 <div align="center">
   <a href="https://eitoportfolio.phtmn.workers.dev" target="_blank">
-    <img src="assets/portfolio-cta.svg" width="440" alt="Enter Live Portfolio — https://eitoportfolio.phtmn.workers.dev" />
+    <img src="assets/portfolio-cta.svg" width="440" alt="Inspect Portfolio — https://eitoportfolio.phtmn.workers.dev" />
   </a>
 </div>
 
