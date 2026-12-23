@@ -1,0 +1,286 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 360" width="1200" height="360" role="img" aria-label="John Erick I. Santizo — The Myth of Sisyphus, Classical Greek Sepia Banner">
+  <defs>
+    <!-- Atmospheric Obsidian & Umber Gradients -->
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#14100D" />
+      <stop offset="55%" stop-color="#1A140F" />
+      <stop offset="100%" stop-color="#241B14" />
+    </linearGradient>
+
+    <radialGradient id="sunHalo" cx="78%" cy="40%" r="44%">
+      <stop offset="0%" stop-color="#D4A862" stop-opacity="0.22" />
+      <stop offset="38%" stop-color="#B88B4A" stop-opacity="0.09" />
+      <stop offset="75%" stop-color="#241B14" stop-opacity="0.03" />
+      <stop offset="100%" stop-color="#14100D" stop-opacity="0" />
+    </radialGradient>
+
+    <linearGradient id="goldLine" gradientUnits="userSpaceOnUse" x1="24" y1="0" x2="1176" y2="0">
+      <stop offset="0%" stop-color="#B88B4A" stop-opacity="0.15" />
+      <stop offset="20%" stop-color="#D4A862" stop-opacity="0.85" />
+      <stop offset="80%" stop-color="#B88B4A" stop-opacity="0.85" />
+      <stop offset="100%" stop-color="#B88B4A" stop-opacity="0.15" />
+    </linearGradient>
+
+    <linearGradient id="eyebrowLine" gradientUnits="userSpaceOnUse" x1="241" y1="0" x2="540" y2="0">
+      <stop offset="0%" stop-color="#D4A862" stop-opacity="0.7" />
+      <stop offset="100%" stop-color="#B88B4A" stop-opacity="0" />
+    </linearGradient>
+
+    <linearGradient id="slopeGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#2B2017" />
+      <stop offset="45%" stop-color="#1D1610" />
+      <stop offset="100%" stop-color="#14100D" />
+    </linearGradient>
+
+    <linearGradient id="farPeakGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#241B14" stop-opacity="0.85" />
+      <stop offset="100%" stop-color="#14100D" stop-opacity="0.95" />
+    </linearGradient>
+
+    <radialGradient id="boulderGrad" cx="68%" cy="28%" r="72%">
+      <stop offset="0%" stop-color="#C8AD87" stop-opacity="0.92" />
+      <stop offset="22%" stop-color="#8C693A" />
+      <stop offset="56%" stop-color="#3B2B1E" />
+      <stop offset="88%" stop-color="#1F1711" />
+      <stop offset="100%" stop-color="#14100D" />
+    </radialGradient>
+
+    <linearGradient id="figureGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#33251A" />
+      <stop offset="55%" stop-color="#1B140F" />
+      <stop offset="100%" stop-color="#14100D" />
+    </linearGradient>
+
+    <linearGradient id="rimGold" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#EFE1C4" />
+      <stop offset="50%" stop-color="#D4A862" />
+      <stop offset="100%" stop-color="#B88B4A" />
+    </linearGradient>
+
+    <filter id="softGlow" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="3" result="blur" />
+      <feMerge>
+        <feMergeNode in="blur" />
+        <feMergeNode in="SourceGraphic" />
+      </feMerge>
+    </filter>
+
+    <!-- Continuous Authentic Greek Key (Meander) Patterns (Aligned to Top & Bottom Bands) -->
+    <pattern id="greekMeanderTop" width="16" height="16" patternUnits="userSpaceOnUse" patternTransform="translate(24, 13)">
+      <path d="M 0 14 H 10 V 6 H 6 V 10 H 2 V 2 H 14 V 14 H 16" fill="none" stroke="#B88B4A" stroke-width="1.35" stroke-linecap="square" stroke-linejoin="miter" opacity="0.78" />
+    </pattern>
+    <pattern id="greekMeanderBot" width="16" height="16" patternUnits="userSpaceOnUse" patternTransform="translate(24, 331)">
+      <path d="M 0 14 H 10 V 6 H 6 V 10 H 2 V 2 H 14 V 14 H 16" fill="none" stroke="#B88B4A" stroke-width="1.35" stroke-linecap="square" stroke-linejoin="miter" opacity="0.78" />
+    </pattern>
+
+    <clipPath id="innerClip">
+      <rect x="24" y="34" width="1152" height="292" rx="2" />
+    </clipPath>
+  </defs>
+
+  <style>
+    .eyebrow {
+      font-family: 'Consolas', 'Courier New', monospace;
+      font-size: 11.5px;
+      letter-spacing: 3.6px;
+      fill: #C8AD87;
+    }
+    .hero-name {
+      font-family: Georgia, 'Times New Roman', serif;
+      font-size: 40px;
+      font-weight: 700;
+      letter-spacing: 4.5px;
+      fill: #E6D5BC;
+    }
+    .hero-role {
+      font-family: 'Consolas', 'Courier New', monospace;
+      font-size: 12.5px;
+      letter-spacing: 2.8px;
+      fill: #D4A862;
+    }
+    .hero-quote {
+      font-family: Georgia, 'Times New Roman', serif;
+      font-style: italic;
+      font-size: 15.5px;
+      fill: #C8AD87;
+    }
+    .hero-meta {
+      font-family: 'Consolas', 'Courier New', monospace;
+      font-size: 11px;
+      letter-spacing: 2.2px;
+      fill: #B88B4A;
+    }
+    @keyframes haloPulse {
+      0%, 100% { opacity: 0.85; }
+      50% { opacity: 1; }
+    }
+    @keyframes moteFloat {
+      0% { transform: translateY(0px); opacity: 0.15; }
+      50% { transform: translateY(-7px); opacity: 0.7; }
+      100% { transform: translateY(0px); opacity: 0.15; }
+    }
+    .halo { animation: haloPulse 6s ease-in-out infinite; }
+    .mote1 { animation: moteFloat 5.2s ease-in-out infinite; }
+    .mote2 { animation: moteFloat 6.8s ease-in-out 1.4s infinite; }
+    .mote3 { animation: moteFloat 4.6s ease-in-out 2.2s infinite; }
+  </style>
+
+  <!-- Outer Obsidian Tablet -->
+  <rect x="0.75" y="0.75" width="1198.5" height="358.5" rx="8" fill="url(#bgGrad)" stroke="#B88B4A" stroke-width="1.5" />
+  <rect x="7" y="7" width="1186" height="346" rx="5" fill="none" stroke="#B88B4A" stroke-width="0.6" opacity="0.45" />
+
+  <!-- Top & Bottom Greek Key Meander Friezes -->
+  <rect x="24" y="13" width="1152" height="16" fill="url(#greekMeanderTop)" />
+  <line x1="24" y1="32" x2="1176" y2="32" stroke="url(#goldLine)" stroke-width="1" />
+
+  <line x1="24" y1="328" x2="1176" y2="328" stroke="url(#goldLine)" stroke-width="1" />
+  <rect x="24" y="331" width="1152" height="16" fill="url(#greekMeanderBot)" />
+
+  <!-- Corner Classical Diamonds -->
+  <g fill="#D4A862" opacity="0.85">
+    <polygon points="15,21 19,17 23,21 19,25" />
+    <polygon points="1177,21 1181,17 1185,21 1181,25" />
+    <polygon points="15,339 19,335 23,339 19,343" />
+    <polygon points="1177,339 1181,335 1185,339 1181,343" />
+  </g>
+
+  <!-- Clipped Inner Artwork Canvas -->
+  <g clip-path="url(#innerClip)">
+    <!-- Warm Mediterranean Dusk Halo -->
+    <rect class="halo" x="24" y="34" width="1152" height="292" fill="url(#sunHalo)" />
+
+    <!-- Subtle Vertical Classical Fluted Column Lines (Left Margin Accent) -->
+    <g stroke="#B88B4A" stroke-width="0.6" opacity="0.18">
+      <line x1="42" y1="44" x2="42" y2="316" />
+      <line x1="47" y1="44" x2="47" y2="316" />
+    </g>
+
+    <!-- Celestial Astrolabe / Sun Arcs Behind Mountain Peak -->
+    <g transform="translate(975, 146)" fill="none" stroke="#B88B4A">
+      <circle r="138" stroke-width="0.7" opacity="0.16" />
+      <circle r="110" stroke-width="0.9" stroke-dasharray="3 6" opacity="0.26" />
+      <circle r="80" stroke-width="0.7" opacity="0.22" />
+      <line x1="-150" y1="0" x2="150" y2="0" stroke-width="0.5" opacity="0.12" />
+      <line x1="0" y1="-150" x2="0" y2="150" stroke-width="0.5" opacity="0.12" />
+      <!-- Cardinal Gold Ticks -->
+      <polygon points="0,-114 3,-110 0,-106 -3,-110" fill="#D4A862" opacity="0.55" />
+      <polygon points="-114,0 -110,-3 -106,0 -110,3" fill="#D4A862" opacity="0.45" />
+    </g>
+
+    <!-- Distant Mountain Range -->
+    <path d="M 555 326 L 690 250 L 758 266 L 870 176 L 932 198 L 1062 96 L 1128 118 L 1178 86 L 1178 326 Z"
+          fill="url(#farPeakGrad)" stroke="#B88B4A" stroke-width="0.8" stroke-opacity="0.28" />
+
+    <!-- Mid-Ground Rocky Ridge -->
+    <path d="M 635 326 L 765 256 L 820 242 L 945 178 L 1045 138 L 1178 88 L 1178 326 Z"
+          fill="#1B140E" opacity="0.85" />
+
+    <!-- Primary Steep Mountain Ascent Slope -->
+    <path d="M 672 326
+             L 732 298 L 766 284 L 802 269 L 836 257 L 866 242
+             L 904 227 L 944 209 L 986 190 L 1028 172 L 1074 150
+             L 1118 132 L 1178 104 L 1178 326 Z"
+          fill="url(#slopeGrad)" />
+
+    <!-- Gilded Rocky Ridge Highlight & Etched Strata -->
+    <path d="M 672 326 L 732 298 L 766 284 L 802 269 L 836 257 L 866 242 L 904 227 L 944 209 L 986 190 L 1028 172 L 1074 150 L 1118 132 L 1178 104"
+          fill="none" stroke="url(#rimGold)" stroke-width="1.8" opacity="0.88" />
+    <g fill="none" stroke="#B88B4A" stroke-width="0.9" opacity="0.26">
+      <path d="M 745 326 L 826 288 L 892 264 L 972 224 L 1054 192 L 1176 138" />
+      <path d="M 835 326 L 916 290 L 1004 252 L 1094 212 L 1176 176" />
+      <path d="M 940 326 L 1038 282 L 1176 226" />
+      <path d="M 866 242 L 882 268 M 944 209 L 966 238 M 1028 172 L 1048 202 M 1118 132 L 1134 168" />
+    </g>
+
+    <!-- Contact Shadow Beneath Boulder & Sisyphus -->
+    <ellipse cx="988" cy="189" rx="44" ry="8" transform="rotate(-24 988 189)" fill="#0B0806" opacity="0.72" />
+    <ellipse cx="892" cy="233" rx="38" ry="6" transform="rotate(-24 892 233)" fill="#0B0806" opacity="0.65" />
+
+    <!-- THE BOULDER (Faceted Classical Stone Sphere) -->
+    <g id="boulder" filter="url(#softGlow)">
+      <path d="M 982 103
+               C 1008 98, 1034 114, 1041 138
+               C 1048 162, 1036 188, 1011 196
+               C 986 204, 959 191, 951 167
+               C 943 142, 957 109, 982 103 Z"
+            fill="url(#boulderGrad)" stroke="#D4A862" stroke-width="1.4" stroke-opacity="0.85" />
+      <!-- Faceted Stone Planes & Gilded Cracks -->
+      <path d="M 964 128 L 988 122 L 1012 134 L 1028 120" fill="none" stroke="#E6D5BC" stroke-width="0.9" opacity="0.45" />
+      <path d="M 988 122 L 994 152 L 1024 162 L 1038 148" fill="none" stroke="#B88B4A" stroke-width="0.9" opacity="0.42" />
+      <path d="M 956 154 L 982 158 L 994 152 L 984 182 L 1006 192" fill="none" stroke="#14100D" stroke-width="1.2" opacity="0.65" />
+      <path d="M 985 108 C 1005 104, 1026 116, 1034 134" fill="none" stroke="#EFE1C4" stroke-width="1.6" stroke-linecap="round" opacity="0.7" />
+    </g>
+
+    <!-- SISYPHUS (Classical Greek Bronze-Relief Silhouette Straining Up the Incline) -->
+    <g id="sisyphus">
+      <!-- Trailing (Back) Leg Braced Squarely on the Slope -->
+      <path d="M 896 196 L 873 216 L 854 236 L 845 241 L 856 244 L 866 239 L 884 221 L 906 204 Z"
+            fill="url(#figureGrad)" stroke="#B88B4A" stroke-width="1.15" stroke-linejoin="round" />
+
+      <!-- Leading (Front) Bent Leg Planted Firmly on the Slope -->
+      <path d="M 906 194 L 930 194 L 934 202 L 921 217 L 917 221 L 928 218 L 931 214 L 943 198 C 945 193, 941 186, 933 185 L 912 184 Z"
+            fill="url(#figureGrad)" stroke="#D4A862" stroke-width="1.2" stroke-linejoin="round" />
+
+      <!-- Torso & Classical Draped Tunic (Chlamys) Leaning Forward -->
+      <path d="M 894 195
+               C 902 178, 916 164, 932 155
+               C 939 151, 946 154, 948 161
+               C 943 171, 934 182, 922 191
+               C 914 196, 902 200, 894 195 Z"
+            fill="url(#figureGrad)" stroke="#D4A862" stroke-width="1.25" stroke-linejoin="round" />
+
+      <!-- Flowing Draped Sash Tail Caught in Mountain Wind -->
+      <path d="M 898 187 C 885 188, 873 193, 863 201 C 874 202, 888 200, 899 195 Z"
+            fill="#241B14" stroke="#B88B4A" stroke-width="0.95" opacity="0.9" />
+
+      <!-- Back Arm Extending to Lower Face of Boulder -->
+      <path d="M 935 162 L 952 169 L 961 169 L 962 176 L 950 177 L 931 170 Z"
+            fill="#1A140F" stroke="#B88B4A" stroke-width="1.05" stroke-linejoin="round" />
+
+      <!-- Front Muscular Arm Bracing Against Boulder -->
+      <path d="M 932 154 L 949 151 L 960 149 L 961 157 L 948 159 L 934 162 Z"
+            fill="url(#figureGrad)" stroke="#EFE1C4" stroke-width="1.2" stroke-linejoin="round" />
+
+      <!-- Bowed Classical Head -->
+      <circle cx="945" cy="143" r="9.5" fill="url(#figureGrad)" stroke="#D4A862" stroke-width="1.25" />
+      <!-- Gilded Rim-Light Along Back & Shoulder -->
+      <path d="M 896 192 C 905 176, 918 162, 934 153 L 948 150"
+            fill="none" stroke="#EFE1C4" stroke-width="1.4" stroke-linecap="round" opacity="0.85" />
+    </g>
+
+    <!-- Drifting Sepia Dust / Ember Motes -->
+    <g fill="#D4A862">
+      <circle class="mote1" cx="892" cy="154" r="1.5" opacity="0.55" />
+      <circle class="mote2" cx="928" cy="122" r="1.8" opacity="0.45" />
+      <circle class="mote3" cx="1058" cy="112" r="1.4" opacity="0.6" />
+      <circle class="mote1" cx="1096" cy="134" r="1.2" opacity="0.4" />
+      <circle class="mote2" cx="815" cy="212" r="1.3" opacity="0.4" />
+      <circle class="mote3" cx="964" cy="92" r="1.6" opacity="0.5" />
+    </g>
+
+    <!-- LEFT TYPOGRAPHY BLOCK -->
+    <g transform="translate(66, 0)">
+      <!-- Eyebrow Epigraph -->
+      <text x="0" y="88" class="eyebrow">THE ASCENT  ·  @EITOPHETAMINE9</text>
+
+      <!-- Decorative Bronze Hairline + Diamond -->
+      <line x1="0" y1="104" x2="215" y2="104" stroke="#B88B4A" stroke-width="1" opacity="0.7" />
+      <polygon points="224,104 228,100 232,104 228,108" fill="#D4A862" />
+      <line x1="241" y1="104" x2="540" y2="104" stroke="url(#eyebrowLine)" stroke-width="0.9" />
+
+      <!-- Hero Classical Name -->
+      <text x="0" y="156" class="hero-name">JOHN ERICK I. SANTIZO</text>
+
+      <!-- Discipline Subtitle -->
+      <text x="2" y="186" class="hero-role">CYBERSECURITY  ·  FULL-STACK SYSTEMS  ·  INDIE GAMES</text>
+
+      <!-- Quote Block with Vertical Bronze Rule -->
+      <line x1="2" y1="210" x2="2" y2="256" stroke="#D4A862" stroke-width="2" opacity="0.85" />
+      <text x="16" y="228" class="hero-quote">"Each deployed system is another stretch of the mountain —</text>
+      <text x="16" y="250" class="hero-quote">there's no peak, it just keeps getting higher."</text>
+
+      <!-- Collegiate Insignia -->
+      <text x="2" y="294" class="hero-meta">BSCS III  ·  CEBU INSTITUTE OF TECHNOLOGY - UNIVERSITY</text>
+    </g>
+  </g>
+</svg>

@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 68" width="500" height="68" role="img" aria-label="Enter Live Portfolio — EitoAscentPortfolio">
+  <defs>
+    <linearGradient id="ctaBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#1E1610" />
+      <stop offset="50%" stop-color="#14100D" />
+      <stop offset="100%" stop-color="#241B14" />
+    </linearGradient>
+    <linearGradient id="ctaStroke" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#B88B4A" />
+      <stop offset="50%" stop-color="#E6D5BC" />
+      <stop offset="100%" stop-color="#B88B4A" />
+    </linearGradient>
+  </defs>
+
+  <!-- Outer Engraved Plaque -->
+  <rect x="1.5" y="1.5" width="497" height="65" rx="6" fill="url(#ctaBg)" stroke="url(#ctaStroke)" stroke-width="1.6" />
+  <rect x="6" y="6" width="488" height="56" rx="3" fill="none" stroke="#B88B4A" stroke-width="0.7" opacity="0.55" />
+
+  <!-- Corner Classical Brackets -->
+  <g stroke="#D4A862" stroke-width="1.4" fill="none">
+    <path d="M 12 18 V 12 H 18" />
+    <path d="M 482 12 H 488 V 18" />
+    <path d="M 12 50 V 56 H 18" />
+    <path d="M 482 56 H 488 V 50" />
+  </g>
+
+  <!-- Left Sisyphus Mountain & Boulder Emblem -->
+  <g transform="translate(30, 17)">
+    <rect x="0" y="0" width="34" height="34" rx="4" fill="#241B14" stroke="#B88B4A" stroke-width="1" />
+    <path d="M 5 28 L 19 14 L 29 28 Z" fill="#14100D" stroke="#D4A862" stroke-width="1.2" stroke-linejoin="round" />
+    <circle cx="21" cy="11" r="4" fill="#D4A862" />
+  </g>
+
+  <!-- Primary & Secondary Text -->
+  <text x="256" y="31" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="14.5" font-weight="700" letter-spacing="3.2" fill="#E6D5BC">
+    ENTER THE LIVE PORTFOLIO
+  </text>
+  <text x="256" y="49" text-anchor="middle" font-family="'Consolas', 'Courier New', monospace" font-size="10.8" letter-spacing="2" fill="#D4A862">
+    EITOPORTFOLIO.PHTMN.WORKERS.DEV  ↗
+  </text>
+
+  <!-- Right Ornamental Arrow Medallion -->
+  <g transform="translate(446, 22)">
+    <polygon points="12,0 24,12 12,24 0,12" fill="#241B14" stroke="#D4A862" stroke-width="1.1" />
+    <path d="M 8 15 L 16 9 M 10 9 H 16 V 15" fill="none" stroke="#E6D5BC" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+</svg>
