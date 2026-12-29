@@ -140,6 +140,10 @@
   <a href="https://github.com/eitophetamine9/EiClash">
     <img src="https://github-readme-stats-ten-mu-57.vercel.app/api/pin/?username=eitophetamine9&repo=EiClash&bg_color=14100D&border_color=B88B4A&title_color=D4A862&text_color=E6D5BC&icon_color=D4A862&cache_seconds=1800&v=2" height="160" alt="EiClash Repository Card" />
   </a>
+  <br /><br />
+  <a href="https://github.com/eitophetamine9/Eincryptor">
+    <img src="https://github-readme-stats-ten-mu-57.vercel.app/api/pin/?username=eitophetamine9&repo=Eincryptor&bg_color=14100D&border_color=B88B4A&title_color=D4A862&text_color=E6D5BC&icon_color=D4A862&cache_seconds=1800&v=2" height="160" alt="Eincryptor Repository Card" />
+  </a>
 </div>
 
 <br />
